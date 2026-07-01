@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0497/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說佛醫經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0793.xml
+    old_id: T17n0793
+hash: sha256:22c35a0c1cbc9ce1d52c3d7e62ed5621ebc0f6751c242be0d27715cd04f909ad

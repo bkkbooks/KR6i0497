@@ -1,0 +1,48 @@
+canonical_identifier: bkk:krp/KR6i0497/v1
+canonical_location: https://kanripo.org/bkk/KR6i0497/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說佛醫經
+  identifiers:
+    alt_id:
+    - T17n0793
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0793.xml
+    old_id: T17n0793
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0497_000.yaml, hash: 'sha256:22c35a0c1cbc9ce1d52c3d7e62ed5621ebc0f6751c242be0d27715cd04f909ad'}
+  - {seq: 1, filename: KR6i0497_001.yaml, hash: 'sha256:a0b4148da69b511fab746754bd198d0df0c8491d7261dbda9a2a9c4c41c0dd1e'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0497_001.markers.yaml, hash: 'sha256:80dedb40e214458eb69e6ff3b8677ed57723bc1fe0b445857e24a84a216fd950'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0497_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1649
+  label: 佛說佛醫經
+  type: juan
+  level: 1
+hash: sha256:7e139a6ce8ca697aaf84a61af0d92b3acddecc59a6f4123ca823898fc50f460f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

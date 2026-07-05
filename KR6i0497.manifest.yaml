@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0497_000.yaml, hash: 'sha256:22c35a0c1cbc9ce1d52c3d7e62ed5621ebc0f6751c242be0d27715cd04f909ad'}
-  - {seq: 1, filename: KR6i0497_001.yaml, hash: 'sha256:a0b4148da69b511fab746754bd198d0df0c8491d7261dbda9a2a9c4c41c0dd1e'}
+  - {seq: 1, filename: KR6i0497_001.yaml, hash: 'sha256:860768c82d4135e52daad498308796b51e6a072f118a6a118b3ea9437d43b391'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0497_001.markers.yaml, hash: 'sha256:80dedb40e214458eb69e6ff3b8677ed57723bc1fe0b445857e24a84a216fd950'}
+  - {seq: 0, role: markers, filename: assets/KR6i0497_000.markers.yaml, hash: 'sha256:60a4d07c4ff3acb4cfd99b6298d5bf0f32d01fec9e3b11a426bd17d700e93b40'}
+  - {seq: 1, role: markers, filename: assets/KR6i0497_001.markers.yaml, hash: 'sha256:91101e1b971693d0bbc71b9738762508b38d3400e45eb23f43a82ade02d44c2c'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,7 +43,4 @@ table_of_contents:
   label: 佛說佛醫經
   type: juan
   level: 1
-hash: sha256:7e139a6ce8ca697aaf84a61af0d92b3acddecc59a6f4123ca823898fc50f460f
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:7c693bc016baa21309ff797de2aa546ae41a2e3423756dba24d6fb7d39004f12
